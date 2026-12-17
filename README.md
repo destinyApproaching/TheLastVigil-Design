@@ -2,7 +2,7 @@
 
 Documentation-only public snapshot for independent AI game design consultation. Unity 3D movement-only action roguelite; Android primary, Windows development, Web secondary. 20-wave campaign, optional Endless; 25 active weapons, four families, 20 main stats, 82 Items/Relics/Keystones/Vows, nine planned callings (eight in accepted 0.8 runtime).
 
-**Current status: Character Identity Revised / R12 Design Freeze approved.** 0.8 technically accepted; 0.9 nine-calling design frozen, implementation and gameplay/balance acceptance pending. The prior independent consultation is complete.
+**Current status: Character Identity Revised / R12 Design Freeze approved.** 0.8 technically accepted; 0.9 nine-calling design frozen; G0 closed with residual risks accepted, original gameplay retained. Framework adaptation next; gameplay/balance acceptance pending. The prior independent consultation is complete.
 
 ## Read first
 1. [APPROVED_DECISIONS.md](APPROVED_DECISIONS.md) — authority, approved decisions, document hierarchy.
