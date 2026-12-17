@@ -1,59 +1,68 @@
-# 0.9 Character Identity — implementation and acceptance plan
+# 0.9 Character Identity — Revised implementation and acceptance plan
 
-> Public consultation export, 2026-12-17. Gameplay/design content from the source snapshot; unavailable internal links are replaced with textual references. The 0.9 mechanics are approved design, not implemented gameplay. This consultation may challenge them; it does not authorize implementation. For current 0.8 runtime status and newer tuning see [CURRENT_BASELINE.md](CURRENT_BASELINE.md).
+**Owner approved R11 and R12, 2026-12-17.** [Frozen design](CHARACTER_IDENTITY_DESIGN.md) supersedes original eight-calling plan. Six implementation tasks, three checkpoints and one final integrated technical gate. Separate owner authorization per task; no automatic queue or new agent infrastructure. No game code change implied by this document.
 
-**Owner-approved scope, 2026-12-17.** [0.9.1 audit](../Reports/CharacterIdentity/CHARACTER_IDENTITY_AUDIT_0_9_1.md) accepted; [0.9.2 philosophy and 0.9.3 consolidated design](CHARACTER_IDENTITY_DESIGN.md) approved (C01–C11 and D01–D13). No runtime change or new validation is implied by approval. Follow AGENTS.md (reference outside public snapshot), workflow (reference outside public snapshot) and testing (reference outside public snapshot). Use one Astra 6.3 session per task, no subagents or CLI helpers. No experiment or model switching is part of 0.9.
+## Schedule
 
-## Schedule and gates
-
-| Task | Scope | Recommended effort | Required earlier gate |
+| Gate/task | Scope | Effort | Dependency |
 |---|---|---|---|
-| 0.9.4.1 | Character Framework | High | 0.9.3 approved |
-| 0.9.4.2 | Gatekeeper & Poacher | Medium | .1 accepted |
-| 0.9.4.3 | Arcanist & Artificer | High | .2 accepted |
-| 0.9.4.4 | Blood Knight & Grave Robber | High | .3 accepted |
-| 0.9.4.5 | Penitent & Revenant | High | .4 accepted |
-| 0.9.4.6 | Character UX & Early Playtest | Medium | .5 accepted |
-| 0.9.5 | Final Regression & Technical Acceptance | High | .6 accepted |
+| R12 | Design Freeze | documentation | Approved |
+| G0 | Recovery & Density/Gameplay Baseline | diagnostic | R12 |
+| 0.9.4.1 | Character Framework Revised | High / C | G0 decision |
+| 0.9.4.2 | Wanderer, Gatekeeper & Poacher | High / C | .1 accepted |
+| G1 | First Character Playtest | human | .2 accepted |
+| 0.9.4.3 | Arcanist & Artificer | High / C | G1 decision |
+| 0.9.4.4 | Blood Knight & Grave Robber | High / C | .3 accepted |
+| 0.9.4.5 | Penitent & Revenant | High / C | .4 accepted |
+| G2 | Android & Structural Gate | diagnostic/human | .5 accepted |
+| 0.9.4.6 | Character UX & Roster Playtest | Medium / B | G2 decision |
+| 0.9.5 | Final Regression & Technical Acceptance | High / C | .6 accepted |
+| 0.10 | Global Balance & Extensive Gameplay Testing | separate | 0.9 accepted |
 
-Each task requires its own owner authorization, versioned Issue, clean verified base and dedicated branch/PR. The first is ready for preparation/owner launch; later issues are not authorized. Only Technical Director may record small authorized documentation changes directly on main. Astra never pushes main or merges. One independent review and owner decision per PR; fix and re-review within the same branch if necessary. No .4.7: integrated Full regression is scheduled once at 0.9.5, not duplicated in 0.9.4.
+## G0 — Recovery and density baseline
 
-### 0.9.4.1 — Character Framework
+A previously developed framework was recovered locally and a focused Unity smoke check passed (reported, not independently reviewed). The framework is not deployed or technically accepted. Remaining work includes nine-ID adaptation, save compatibility and platform persistence validation. Recovery does not accept .1.
 
-Risk C. Foundation only; no concrete hero mechanics, no new player-facing balance or incomplete stat/slot/starting-pool changes. Existing callings remain playable with their legacy behavior until each complete identity is integrated as a coherent unit. Define stable identity and presentation mapping including Arcanist = existing Pyromancer ID 2; retain all weapon ordinals and legacy adapters. A name-only presentation transition is not a requirement for this task; no serializable renumbering. Approved new catalog values remain documented until their owning task.
+Remaining G0: use verified accepted 0.8.9.1 Windows build where available; three human attempts (Falchion, Automatic Rifle, Laser; valid legacy starter/calling), waves 1–8, extend one successful run toward campaign clear. Record seed/build, movement/pressure/feel and per-wave spawn opportunities/admissions/failure reasons, live mean/median/peak, time without enemies/available targets, paid kills/lifetime, actual XP/coins/missed resources. Reuse existing ArenaCombatEvidence/diagnostics; no telemetry service or simulation engine. Historical wave5 mean .76 vs wave8 21.30 is one automated-input run, not causal proof. Separate kill throughput from spawn/admission constraints. If poor tempo confirmed, propose bounded reversible experiment on existing wave parameters alone, matched seeds/builds and income/difficulty/load checks, separate owner authorization for code/config changes; no global balance. G0 owner decision before specialized implementation, not a requirement to prove final fun.
 
-- Trace current calling lookup, production and legacy inventory creation/restore, actual modifiers and event ordering, wave admission, pause/end/abandon/restore, relic gating, healing and Save V2 codec, journal and WebGL storage. Report source conflicts before changing affected behavior.
-- Introduce the minimum distinct innate calling source/lifecycle (InnateCallingEffect or equivalent existing architecture). Reuse appropriate execution seams, typed source/life/copy identities and bounded event order. Establish a neutral/no-op path even with zero relics, no effect leakage across run or wave lifecycles, no relic inventory/slots/sale/reward entries or relic-count changes. Do not pre-build hypothetical generic systems, implement any of the eight abilities or modify SC01 healing behavior. Record the SC01 Leech/diversion integration seam and unresolved conflicts read-only.
-- Version the active-run schema; distinguish valid recognized prior-schema active data from corrupt/unknown/ambiguous data. Incompatible active run is non-resumable and returns to a safe hub/new-run flow with committed metaprogression (including highest verified clear and unlocks), preferences and unrelated/legacy data preserved. A/B publication, predecessor continuity, terminal suppression, reset/retry reconciliation and interruption safety remain intact. Neither stale A nor B can resurrect an incompatible run; do not blindly delete files, reinterpret old bytes, fabricate unverified progression, overwrite ambiguous state or bypass required confirmation or persistent callback. New schema preserves exact market/pending reward/RNG data and safe pre-wave retry. Follow existing native and WebGL persistent-data verification, including errors and explicit recovery paths. Update SAVE_FORMAT.md to reflect actual implemented behavior. Keep the existing journal format where possible; use a clear schema discriminator, not a global metadata reset.
-- Compact targeted tests: stable calling/weapon identity and legacy adapters; neutral innate execution with empty relic inventory; run/wave lifecycle isolation and reset/restore; known old active and terminal, mixed A/B versions, unrelated metadata preservation, stale-copy prevention, interrupted/error/uncertain transitions, malformed/unknown inputs and existing integrity/RNG/transaction regression; new-schema round-trip including pending shop/reward. WebGL-specific logic tests and a focused real browser persistence check if affected, using isolated profiles. No physical device requirement. Evidence must distinguish mock vs browser/native execution.
-- Non-goals: Bastion, Hunt, Resonance, Network, Blood Reserve, Treasure, Ascension and Divided Soul, balance constants, shop smelting, new art, UI overhaul, infrastructure experiments, packages/project settings, serialized GUID migrations, active-combat serialization. Do not alter unrelated old gameplay to make new tests pass.
+## 0.9.4.1 — Framework revised
 
-Deliver one PR plus sanitized task report (reference outside public snapshot) when created, with tested SHA, actual checks, counts, limitations, compatibility matrix and unresolved follow-up; stop before merge. Use the existing runner and the smallest adequate Focused/Core and targeted player checks. Do not routinely run Full at this step; if the actual change makes the standing Full rule necessary or evidence insufficient, report the reason and seek explicit authorization for additional Full instead of silently expanding the plan.
+Reuse recovered framework, verify compatibility against approved design and preserve earlier work. Adapt stable IDs 0–8, Arcanist legacy ID2, no-op/absent innate source valid incl empty inventory. Preserve legacy gameplay until each complete identity lands; ID8 architecture support only, playable D09 Wanderer in .2. No concrete abilities/gifts/unlock/capacity rebalance here. Trace SC01 actual-heal seam read-only.
 
-### 0.9.4.2 — Gatekeeper & Poacher
+Save V2: verify recognized incompatible 88401 vs recovered 90401 payload, select explicit discriminator only if actual layout requires it. Preserve A/B publication/predecessor/terminal/uncertain reset safety and exact current-compatible pending rewards/market/RNG/retry. Verified meta/settings and prior unlocks retained; investigate legacy Arcanist/Artificer migration distinction, report missing reliable evidence. No fake meta, no destructive or ambiguous overwrite. Update SAVE_FORMAT only to actual delivered format. Targeted stable IDs/legacy adapter/no innate/lifecycle tests, old/new mixed A/B and terminal/corrupt/unknown/interrupted cases, PlayerPrefs isolation and actual browser persistent recovery if affected. Focused/Core and risk-based targeted builds; no routine Full, 914 baseline historical. Report tested SHA, counts, exact head, source findings and limitations; independent review and owner acceptance.
 
-Implement D01/D02 and the two corresponding D09 entries together, with SC02/SC03 boundaries. Validate shield charge/pausing, shared immunity and dodge order, Iron Tithe, actual-hit callbacks; reachable target, boss thresholds, legal target preferences, non-recursive and exact kill credit. Deterministic short fixtures plus actual mechanic feedback check. Resolve precise remaining trigger policies in issue before change.
+## 0.9.4.2 — Wanderer, Gatekeeper & Poacher
 
-### 0.9.4.3 — Arcanist & Artificer
+Implement complete D01/D02/D09 profiles and Wanderer ID8; initial/default selection and new-profile unlock progression without relocking confirmed old access; remaining legacy identities stay functional pending their complete replacements. Minimal cards and feedback now, not final UX. SC02/03/06: Dodge/shield/shared immunity/actual-loss events, recharge bounds, K02 and R08/R13; mark acquire/retain/reacquire/life reuse, boss/elite, D/S/P and K12 composition, no targeting changes. Three starter options each, check initial profile and opening.
 
-Close D03/D04/D11 open strength, consumption, source eligibility and mark-composition details against actual source; then integrate both D09 entries. Test single-weapon innate application, D/S/P, Bleed normalization, existing snapshot strength, cooldown and recursion limits; two-node bounds, swept crossing, legal replacement, no synthetic device event, universal weapon access and bounded Android-friendly feedback. Check status and device conflict groups and representative weapon cases.
+## G1 — First Character Playtest
 
-### 0.9.4.4 — Blood Knight & Grave Robber
+Human compare first three identities at same seeds and common weapon where possible (Falchion Wanderer/Gatekeeper; Revolver Wanderer/Poacher). Record actual movement, mark access/uptime, shield recharge and effect visibility, decisions and first-market viability. Owner evaluates whether rules feel distinct; surface major blockers before .3, no automatic redesign.
 
-Implement D05/D06/D13 and D09 entries after confirming source findings from .1. Test source budget, cap, full-HP handling, overflow ordering, actual healing, fractional diversion and no stacking; cache spawn timing, contact, no Magnet/drone interaction, exactly-once success/abandon/restore, deterministic rounding/placement and payout. Close active buff/threshold and final timing semantics before implementation.
+## 0.9.4.3 — Arcanist & Artificer
 
-### 0.9.4.5 — Penitent & Revenant
+Implement D03/D04/D11 + D09. Test single-weapon D/S/P admission, Hex intrinsic S/Slime P, ordinary relic-first status ordering, expiry TR01, stronger/weaker refresh, global and per-life ICD, lethal/stale rejection, one non-consuming reaction, no recursion/double scaling. Network threshold/capsule, creation overlap, swept entry, no synthetic replacement/warp crossings, mark retention, K12, no device events, bounded performance. Minimal feedback; prioritize actual Mines/Mortar and Frost Lantern starts here. R25–R28/status and device conflicts.
 
-Implement D07/D08/D12 and D09 entries. Preserve full inventory and market transaction guarantees: per-copy IV+ tempering rank/residue/save, no extra slot, tier value independent of price, no resale exploit, frozen stock and locks, free starter basis on sale/merge, slot/family/vow compatibility, fixed clocks and budgets. Test five weapon archetypes, no double scaling, utility exclusions and representative Endless progress. This is not a global balance change. If later payload revisions are incompatible, version and preserve the .1 reset policy.
+## 0.9.4.4 — Blood Knight & Grave Robber
 
-### 0.9.4.6 — Character UX & Early Playtest
+Implement D05/D06/D13 + D09. Actual HP observation, Leech budget/fractions, full HP, R12/K09/K11/B01/B02/I33/R05, expiry and snapshot, no diversion. Cache reachable deterministic placement/contact/early completion, one successful reward only, no physical procs; exact free Reroll entitlement through reward/market restore, locks, sold gaps, disabled refresh, first successful count advance, RNG/transaction failure/retry, Finish/Continue. Version actual incompatible payload changes, preserve .1 reset policy. Minimal feedback and opening checks.
 
-Integrate and check the eight player-facing names/descriptions, capacity and starts, short rule/price card, passive indicators and mobile-safe layout; use temporary minimal readable indicators, not final character models. Check all 24 starter choices manually for wave-one viability (two copies for Revenant); log seed, build, result and observations, including failures, not just win rate. Check representative normal, boss and late/Endless scenarios; compare actual movement/choices, shield window, target access, reaction frequency, node placement, cache routing, reserve use, temper progress, Revenant tempo and shop interactions. A targeted automated contract or staged fixture may assist, but do not build a heavy 24-opening PlayMode simulation or synthetic balance engine. Distinguish manual operator checks from subjective Project Owner acceptance. Raise substantial blockers; tune only authorized prototype defects, don't silently redesign or start 0.10.
+## 0.9.4.5 — Penitent & Revenant
 
-### 0.9.5 — Final Regression & Technical Acceptance
+Implement D07/D08/D12 + D09. Shared applicable intrinsic strength, five archetypes and all 25 definitions audited, Hex base/cap/storage distinctions, no double scaling, fixed clocks/common budgets, K04/K05/K06/K08 and Silent Forge. Atomic per-copy IV rank/Gold/Discount/restore, safe representable bounds, no smelt or point residue, no paid-basis rank increase, free dual copies merge/sale. Stable legal capacity and full eight-slot UI usability. Test both low-tier starts and representative Endless, no global balance. Version incompatible payload changes. Minimal readable rank/slot feedback.
 
-Run one integrated Full at exact final tested revision, retaining the 914 baseline identities except explicitly documented intentional legacy-contract replacements with equivalent invariant coverage. Reconcile test names and failures, not just counts; record new tests and any substitutions. Verify integrated SC01–SC06 and targeted catalog conflicts, five archetypes, deterministic persistence and new-schema checkpoint compatibility. Build Windows x64, Android ARM64, WebGL; Windows process restart and actual persistent Chrome/WebGL restoration with isolated profiles. Check basic mobile viewport readability, no hidden blocking defects; physical Android and allocation measurement remain deferred (NOT RUN/BLOCKED as applicable) to 0.10, not passed. Document actual build paths/results; rerun only for a technical reason and within authorized corrective scope. Independent review, owner acceptance and squash merge are distinct. Global balance, production art, real-device and sustained horde/performance validation, human gameplay/release acceptance remain separate in 0.10.
+## G2 — Android & structural
 
-## Evidence discipline
+Physical Android attempt moved forward from 0.10, optional baseline installation at G0 if available. Identify actual device/OS/build and compare six-slot Wanderer control with Revenant eight rapid fire, devices, statuses, K08/other proc workloads, Hungry Crowd, Silent Forge, high density and sustained Endless. Existing staged checkpoints for controlled load; real sustained 15–30 min for thermals/memory. Record p50/p95/p99 frame times, CPU/GPU, active counts, GC, memory, thermals, UI/touch/save durability. 30 FPS minimum and 60 preferred are provisional targets, not certified device requirements. Revalidate allocation instrument with positive control (old 4096-byte control returned zero); no claim allocation-free from GC. If blocked mark BLOCKED/NOT RUN and seek explicit owner deferral, never fake PASS. Optimize measured hotspots; no hidden gameplay changes by FPS or unapproved caps.
 
-Use Fast/Ultra Fast off, normal effort, compact outputs and existing tooling. Keep raw logs, builds, credentials and session traces out of Git; use compact deterministic results with exact test counts, test names/failures, tested revision, duration and evidence paths. Record limitations and use NOT RUN where applicable. Existing 0.8.9.1 Full 914/914 is historical baseline, not a current pass for 0.9.
+## 0.9.4.6 — UX and roster playtest
+
+Nine cards, correct D09 unlocks/gifts/slots, clear 2–3 lines, readable mobile passive indicators, rank UI and eight slots. No production art. Structural checks all 27 selections at final revision, one human first-wave/first-market screen each; eight high-risk selections get two additional seeds through waves1–3 (Gatekeeper Maul; Arcanist Frost Lantern; Artificer Mines/Mortar; Blood Knight Orbit Blades; Penitent Sniper Rifle; Revenant Chain Lightning/Sticky Slime). 27+16=43 initial short runs, staged across implementation; reuse only still-applicable evidence. Address further risk incl Penitent Maul/Grave Robber Boomerang as needed. Record seed, SHA, kills, resources, HP, realization of ability, readability, input/feel, failures. Surviving by only running is not enough; viable opening and economy without mandatory rare drop. No heavy 27-opening balance simulator. Human experience vs automatic contract evidence separate. Candidate replacements require owner approval; no silent swap. Check campaign, boss and representative late/Endless.
+
+## 0.9.5 — Final technical acceptance
+
+One integrated Full on final tested revision; retain 914 historical baseline case identities except explicitly documented intentional legacy replacements with equivalent invariant coverage. Reconcile names not just counts, test SC01–SC06 and targeted catalog conflicts, five archetypes, 27 profiles, deterministic persistence. Windows x64, Android ARM64, WebGL builds; Windows process restart, isolated real Chrome persistent restoration, mobile viewport, final Android regression as available. Physical Android and allocations not passed by build alone; G2 blocker deferral only explicit owner decision. No gameplay-critical unresolved defects; owner gameplay screening separate, global balance and release acceptance remain open. No routine repeated Full; earlier Full only when justified by risk and separately authorized.
+
+## Workflow and evidence
+
+Each implementation task needs separate owner authorization, independent review and acceptance. Report exact tested revision, actual checks and limitations; historical baseline is not a new pass. No code change or implementation launch is authorized by this public document.

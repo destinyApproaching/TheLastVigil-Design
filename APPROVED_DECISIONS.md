@@ -1,11 +1,21 @@
-# Approved decisions and review scope — Character Identity 0.9
+# Approved decisions — Character Identity Revision R01–R12
 
-**2026-12-17:** 0.8 Shop Evolution technically accepted; 0.9.1 audit accepted; 0.9.2 C01–C11 and 0.9.3 D01–D13 approved for staged implementation, but the new character mechanics are not reported implemented at the pinned private main snapshot. Independent consultation is now a **Character Identity & Game Complexity review**, not an implementation request. All 0.9 design decisions are open to reasoned challenge in this consultation; only Project Owner can change them. No consensus or new approval is implied.
+Project Owner approved the complete Design Freeze including F01–F09 on 2026-12-17 and authorized documentation synchronization only. [Design](docs/CHARACTER_IDENTITY_DESIGN.md) and [plan](docs/CHARACTER_IDENTITY_IMPLEMENTATION_PLAN.md) are normative; historical consultation and audit are rationale, not execution instructions.
 
-1. [Current gameplay baseline](docs/CURRENT_BASELINE.md): implemented systems, approved provisional tuning and evidence limitations.
-2. [Character Identity approved design](docs/CHARACTER_IDENTITY_DESIGN.md): exact C01–C11 and D01–D13, starters and compatibility rules. Authoritative for proposed 0.9 design.
-3. [Character Identity source audit](Reports/CharacterIdentity/CHARACTER_IDENTITY_AUDIT_0_9_1.md): legacy roster and risks, not measured fun.
-4. [Shop Evolution consolidated design](docs/SHOP_EVOLUTION_DESIGN.md): full 82-entry catalog and 25 weapons, 20 main stats, economy and contracts. Later delivered tuning in current baseline supersedes provisional examples where inconsistent.
-5. [Character Identity implementation plan](docs/CHARACTER_IDENTITY_IMPLEMENTATION_PLAN.md): proposed stage boundaries; not a request to code or evidence of completion.
+| Stage | Approved decision |
+|---|---|
+| R01 | C04 conditional trade-offs, C08 persistent identity, C10 controlled complexity. |
+| R02 | Pure Bastion: fixed 5s recharge near 3m, one shield, .75s shared immunity, no damage penalty. |
+| R03 | Marked Prey: 8/10m hysteresis, +35% target vulnerability, no hunt reward/penalty. |
+| R04 | Pure Resonance: .8s alternate Burn/Poison, innate-only reaction, 2s target ICD, radius2m, no consumption; D11 simple formula. |
+| R05 | Pure Network: 5m displacement, two nodes, 1m full width, +20% for3s, creation/entry, no outside penalty. |
+| R06 | Blood Recovery: actual heal 1:1, cost6/cap12, +30% for4s, no diversion. |
+| R07 | Treasure Hunter: one cache at30%, radius1.4m, cumulative .8s, next market free Reroll, ordinary stipend. |
+| R08 | Pure Ascension: two slots, tier multipliers, direct Gold IV+N, unlimited design rank, D12. |
+| R09 | Pure Divided Soul: eight slots, two free starters, ×.78 damage, ordinary frequency, Silent Forge legal. |
+| R09.1 | Add Wanderer ID8, no innate or penalty, update C01/C03/C04/C10. |
+| R10 | Wanderer +8 Vitality/+10 Power, retain other gifts; Artificer Turret/Mines/Mortar; Penitent Maul/Sniper Rifle/Laser; Revenant Automatic Rifle/Chain Lightning/Sticky Slime; unlocks 0/0/0/1/2/3/6/10/15 in display order. |
+| R11 | Incremental validation, G0/G1/G2, recover framework, 27+16 human runs, early physical Android, single agent, Focused/Core and final Full. |
+| R12 | Consolidated design and F01–F09 approved; documentation only, no runtime changes authorized. |
 
-Historical 0.8.2–0.8.3 decisions remain available in [archive](docs/HISTORICAL_APPROVED_DECISIONS_0_8_3.md). Earlier reports are context only. Distinguish current implementation, approved design, candidate tuning, assumptions and new proposals. No source code access, credentials, implementation, balance freeze or new feature approval requested.
+F01 defense order/common immunity; F02 independent multiplicative vulnerabilities; F03 status/refresh/reaction ordering; F04 Network geometry and discontinuities; F05 actual-heal observation; F06 free Reroll atomicity; F07 Gold tempering/Discount/Hex scaling; F08 stable identity/save migration; F09 documentation refresh. Exact contracts in frozen design. Initial tuning not final balance. Implementation and playtests remain pending.
