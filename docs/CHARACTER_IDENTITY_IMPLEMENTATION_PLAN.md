@@ -8,8 +8,8 @@
 |---|---|---|---|
 | R12 | Design Freeze | documentation | Approved |
 | G0 | CLOSED — recovery and pacing investigation; candidate rejected, residual risks accepted | High / diagnostic | Owner accepted 2026-12-18 |
-| 0.9.4.1 | Character Framework Revised | High / C | G0 decision |
-| 0.9.4.2 | Wanderer, Gatekeeper & Poacher | High / C | .1 accepted |
+| 0.9.4.1 | Character Framework Revised — ACCEPTED | High / C | Owner accepted 2026-12-18 |
+| 0.9.4.2 | Wanderer, Gatekeeper & Poacher — NEXT | High / C | .1 accepted |
 | G1 | First Character Technical Check; optional owner playtest | focused / optional human | .2 accepted |
 | 0.9.4.3 | Arcanist & Artificer | High / C | G1 decision |
 | 0.9.4.4 | Blood Knight & Grave Robber | High / C | .3 accepted |
@@ -35,7 +35,7 @@ If evidence supports a foundational defect, propose a small reversible correctio
 
 ### G0.3 — Owner gate (closed)
 
-G0 closed by Project Owner on 2026-12-18: recovery PASS, G0.1 audit accepted with limitations, G0.2 investigation completed / candidate rejected / original gameplay retained, G0.3 residual risks explicitly accepted. W5 +3 s reduced longest gaps 40.9%/43.5% but worsened target access and pickup windows, exceeded income tolerance in matched completions (replay variance prevents full causal attribution), and failed two of 13 Focused cases. Restored baseline Core reported 570/570 (255 EditMode, 315 PlayMode). Long-run strict replay repeatability unconfirmed; comparable rendered Windows Player p99 NOT RUN. W4/W6 sparse pacing, W7 pressure, W8 cap monitoring and longer replay variance remain open for subsequent validation/0.10. No claim pacing fixed or human fun accepted. Isolated standard Windows profile and borderless menu launch verified; windowed visual test NOT RUN. Windows-only policy remains. Next 0.9.4.1 framework adaptation; preserve recovered work. No new hero abilities in .1.
+G0 closed by Project Owner on 2026-12-18: recovery PASS, G0.1 audit accepted with limitations, G0.2 investigation completed / candidate rejected / original gameplay retained, G0.3 residual risks explicitly accepted. W5 +3 s reduced longest gaps 40.9%/43.5% but worsened target access and pickup windows, exceeded income tolerance in matched completions (replay variance prevents full causal attribution), and failed two of 13 Focused cases. Restored baseline Core reported 570/570 (255 EditMode, 315 PlayMode). Long-run strict replay repeatability unconfirmed; comparable rendered Windows Player p99 NOT RUN. W4/W6 sparse pacing, W7 pressure, W8 cap monitoring and longer replay variance remain open for subsequent validation/0.10. No claim pacing fixed or human fun accepted. Isolated standard Windows profile and borderless menu launch verified; windowed visual test NOT RUN. Windows-only policy remains. Framework accepted; no new hero abilities in .1.
 Owner accepted the diagnostic evidence and residual risks before framework launch. No mandatory fresh human playtest at G0. Human fun remains NOT RUN for the new baseline until actually tested. Global balance remains 0.10. Preserve recovery work; if an approved G0 correction lands before .1, incorporate the new accepted base without rewriting recovered commits and update the issue pin before launch.
 
 ## 0.9.4.1 — Framework revised
@@ -45,6 +45,8 @@ Reuse recovered framework, verify compatibility against approved design and pres
 Save V2: verify recognized incompatible 88401 vs recovered 90401 payload, select explicit discriminator only if actual layout requires it. Preserve A/B publication/predecessor/terminal/uncertain reset safety and exact current-compatible pending rewards/market/RNG/retry. Verified meta/settings and prior unlocks retained; investigate legacy Arcanist/Artificer migration distinction, report missing reliable evidence. No fake meta, no destructive or ambiguous overwrite. Update SAVE_FORMAT only to actual delivered format. Targeted stable IDs/legacy adapter/no innate/lifecycle tests, old/new mixed A/B and terminal/corrupt/unknown/interrupted cases, Windows PlayerPrefs isolation; browser persistent recovery deferred until platform reauthorization. Focused/Core and risk-based targeted builds; no routine Full, 914 baseline historical. Report tested SHA, counts, exact head, source findings and limitations; independent review and owner acceptance.
 
 ## 0.9.4.2 — Wanderer, Gatekeeper & Poacher
+
+0.9.4.1 accepted by Project Owner on 2026-12-18 after independent review. Stable IDs 0–8 and optional innate source delivered; legacy gameplay unchanged, Wanderer reserved until .2. Reported Focused 52/52, Core 590/590 (570 prior cases retained), Windows x64 persistence 3/3; no independent test execution. Next .2 implements complete Wanderer/Gatekeeper/Poacher profiles. Preserve legacy decoding and verified previous unlocks; distinguish pre-D09 journals from newly written profiles and resolve ambiguous zero-best/no-verified-journal cases without inventing history. Full/G2/human and Android/WebGL remain deferred.
 
 Implement complete D01/D02/D09 profiles and Wanderer ID8; initial/default selection and new-profile unlock progression without relocking confirmed old access; remaining legacy identities stay functional pending their complete replacements. Minimal cards and feedback now, not final UX. SC02/03/06: Dodge/shield/shared immunity/actual-loss events, recharge bounds, K02 and R08/R13; mark acquire/retain/reacquire/life reuse, boss/elite, D/S/P and K12 composition, no targeting changes. Three starter options each, check initial profile and opening.
 
