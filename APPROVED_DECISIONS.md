@@ -17,5 +17,6 @@ Project Owner approved the complete Design Freeze including F01–F09 on 2026-12
 | R10 | Wanderer +8 Vitality/+10 Power, retain other gifts; Artificer Turret/Mines/Mortar; Penitent Maul/Sniper Rifle/Laser; Revenant Automatic Rifle/Chain Lightning/Sticky Slime; unlocks 0/0/0/1/2/3/6/10/15 in display order. |
 | R11 | Incremental validation, G0/G1/G2, recover framework, 27+16 human runs, early physical Android, single agent, Focused/Core and final Full. |
 | R12 | Consolidated design and F01–F09 approved; documentation only, no runtime changes authorized. |
+| Post-R12 / Strategy B | Owner approved early technical combat pacing/spawn diagnostics and separately authorized bounded foundational correction if warranted; remove mandatory G0 human runs, retain G1 technical gate with optional human session, consolidate principal 27+16 human screening at .6. No character mechanic or global balance change. |
 
 F01 defense order/common immunity; F02 independent multiplicative vulnerabilities; F03 status/refresh/reaction ordering; F04 Network geometry and discontinuities; F05 actual-heal observation; F06 free Reroll atomicity; F07 Gold tempering/Discount/Hex scaling; F08 stable identity/save migration; F09 documentation refresh. Exact contracts in frozen design. Initial tuning not final balance. Implementation and playtests remain pending.

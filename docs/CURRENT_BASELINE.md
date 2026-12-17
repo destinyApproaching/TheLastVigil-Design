@@ -4,7 +4,7 @@ Snapshot date: 2026-12-17. Based on verified source documentation at revision `7
 
 ## Current vs proposed
 - 0.8 Shop Evolution: all twelve implementation tasks technically accepted on December 17. Historical Full: 914/914 (308 EditMode, 606 PlayMode; 909 prior cases retained). Windows restart and WebGL persistent checkpoint recovery were checked. Android ARM64 test APK built, physical Android NOT RUN; allocation-byte measurement BLOCKED due to failed positive control. Global balance, sustained density, human replayability and release acceptance remain open.
-- R01–R12 Design Freeze approved: nine planned callings, eight specialized mechanics and Wanderer, 27 starter selections. Previously developed framework recovered locally, but no new mechanics deployed or technical acceptance reported. G0 density baseline pending; early physical Android/allocations at G2. Existing accepted 0.8 roster remains as in historical audit.
+- R01–R12 Design Freeze approved: nine planned callings, eight specialized mechanics and Wanderer, 27 starter selections. Previously developed framework recovered locally, but no new mechanics deployed or technical acceptance reported. Strategy B approved: G0 technical pacing/spawn diagnosis pending, bounded correction if justified and separately authorized before character implementation; no mandatory G0 human runs, G1 technical check with optional human playtest, principal human screening at .6; early physical Android/allocations at G2. Existing accepted 0.8 roster remains as in historical audit.
 - 0.7 enemy/wave diversity technically accepted: 20 ordinary, six elite, three boss identities, nine boss phases, ten wave archetypes. Actual sustained crowd density and readability remain unverified.
 
 ## Game loop and catalog

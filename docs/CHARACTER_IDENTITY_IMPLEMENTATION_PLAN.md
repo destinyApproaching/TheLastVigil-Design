@@ -7,10 +7,10 @@
 | Gate/task | Scope | Effort | Dependency |
 |---|---|---|---|
 | R12 | Design Freeze | documentation | Approved |
-| G0 | Recovery & Density/Gameplay Baseline | diagnostic | R12 |
+| G0 | Recovery & Combat Pacing / Spawn Diagnostics; bounded correction if authorized | High / diagnostic | R12 |
 | 0.9.4.1 | Character Framework Revised | High / C | G0 decision |
 | 0.9.4.2 | Wanderer, Gatekeeper & Poacher | High / C | .1 accepted |
-| G1 | First Character Playtest | human | .2 accepted |
+| G1 | First Character Technical Check; optional owner playtest | focused / optional human | .2 accepted |
 | 0.9.4.3 | Arcanist & Artificer | High / C | G1 decision |
 | 0.9.4.4 | Blood Knight & Grave Robber | High / C | .3 accepted |
 | 0.9.4.5 | Penitent & Revenant | High / C | .4 accepted |
@@ -19,11 +19,20 @@
 | 0.9.5 | Final Regression & Technical Acceptance | High / C | .6 accepted |
 | 0.10 | Global Balance & Extensive Gameplay Testing | separate | 0.9 accepted |
 
-## G0 — Recovery and density baseline
+## G0 — Recovery & Combat Pacing / Spawn Diagnostics
 
 A previously developed framework was recovered locally and a focused Unity smoke check passed (reported, not independently reviewed). The framework is not deployed or technically accepted. Remaining work includes nine-ID adaptation, save compatibility and platform persistence validation. Recovery does not accept .1.
 
-Remaining G0: use verified accepted 0.8.9.1 Windows build where available; three human attempts (Falchion, Automatic Rifle, Laser; valid legacy starter/calling), waves 1–8, extend one successful run toward campaign clear. Record seed/build, movement/pressure/feel and per-wave spawn opportunities/admissions/failure reasons, live mean/median/peak, time without enemies/available targets, paid kills/lifetime, actual XP/coins/missed resources. Reuse existing ArenaCombatEvidence/diagnostics; no telemetry service or simulation engine. Historical wave5 mean .76 vs wave8 21.30 is one automated-input run, not causal proof. Separate kill throughput from spawn/admission constraints. If poor tempo confirmed, propose bounded reversible experiment on existing wave parameters alone, matched seeds/builds and income/difficulty/load checks, separate owner authorization for code/config changes; no global balance. G0 owner decision before specialized implementation, not a requirement to prove final fun.
+**Owner-approved post-freeze amendment — Strategy B (2026-12-17).** Early technical correction of combat pacing before character implementation; substantial human playtesting moves to the functional nine-character alpha at 0.9.4.6. Prior owner observations and uneven historical density justify investigation without requiring three new owner runs. This supersedes the earlier G0 mandatory human baseline and G1 mandatory human session, not C01–C11, D01–D13, F01–F09 gameplay rules or approved tuning.
+
+### G0.1 — Combat Pacing & Spawn Diagnostics (current)
+Use accepted 0.8.9.1 source and verified existing Windows build/evidence if available. Audit all 20 campaign waves, ten archetypes and representative Endless schedules; distinguish planned opportunities/units, attempted and admitted lives, failed admissions/placement/reservations, cap saturation, kill throughput/lifetime, exposure and combat downtime. Inspect accepted schedule and population contracts, formations, threat composition, wave duration, HP/speed, economy, progression and performance. Compare weak/typical/strong representative legal builds using existing controlled fixtures or automated input, matching seeds/settings/build state when possible; distinguish natural runs, staged data, static estimates and historical mixed-revision evidence. Prior wave5 mean .76 vs wave8 21.30 is not causal proof. Use the existing production Vigil diagnostics only where verified; historical Arena mode is not automatically equivalent. Reuse artifacts and bounded focused checks; no new telemetry service, simulator, permanent instrumentation or mandatory owner play. Missing metrics are NOT RUN/BLOCKED, not estimates presented as observations. Preserve real saves and delivered builds. Deliver a cause/evidence matrix, prioritized candidate fixes, proposed acceptance measures and tradeoffs, including resource and load consequences. No gameplay or configuration changes during G0.1.
+
+### G0.2 — Bounded correction (conditional; separate authorization)
+If evidence supports a foundational defect, propose a small reversible correction to existing scheduling/spawn/admission parameters or a directly implicated defect; do not silently alter difficulty, progression, catalog, character mechanics, population caps or economy. Preserve wave identity, intentional quiet windows, elite/boss peaks and strong-build advantage; no automatic DPS-compensating spawn scaling. Compare baseline and candidate under matched scenarios, inspect resource flow and workload, and verify existing safety/settlement invariants. Agree numerical criteria and implementation scope with owner before changes; use a separate issue/branch and independent review if production code/configuration changes. Do not equate constant enemy count with good pacing or assume every low-density wave is broken. If evidence does not justify a correction, record the reason.
+
+### G0.3 — Owner gate
+Owner accepts the diagnostic/correction evidence or explicitly accepts remaining risk before launching revised Issue #16. No mandatory fresh human playtest at G0. Human fun remains NOT RUN for the new baseline until actually tested. Global balance remains 0.10. Preserve recovery work; if an approved G0 correction lands before .1, incorporate the new accepted base without rewriting recovered commits and update the issue pin before launch.
 
 ## 0.9.4.1 — Framework revised
 
@@ -35,9 +44,9 @@ Save V2: verify recognized incompatible 88401 vs recovered 90401 payload, select
 
 Implement complete D01/D02/D09 profiles and Wanderer ID8; initial/default selection and new-profile unlock progression without relocking confirmed old access; remaining legacy identities stay functional pending their complete replacements. Minimal cards and feedback now, not final UX. SC02/03/06: Dodge/shield/shared immunity/actual-loss events, recharge bounds, K02 and R08/R13; mark acquire/retain/reacquire/life reuse, boss/elite, D/S/P and K12 composition, no targeting changes. Three starter options each, check initial profile and opening.
 
-## G1 — First Character Playtest
+## G1 — First Character Technical Check
 
-Human compare first three identities at same seeds and common weapon where possible (Falchion Wanderer/Gatekeeper; Revolver Wanderer/Poacher). Record actual movement, mark access/uptime, shield recharge and effect visibility, decisions and first-market viability. Owner evaluates whether rules feel distinct; surface major blockers before .3, no automatic redesign.
+Retain the gate after .2: use existing automated/controlled scenarios to compare first three identities at matching seeds/common weapons where feasible (Falchion Wanderer/Gatekeeper; Revolver Wanderer/Poacher). Record actual movement, mark access/uptime, shield recharge, effect visibility and opening/market viability where observable. Short owner playtest is optional, not a blocking prerequisite; if skipped mark subjective experience NOT RUN and explicitly carry risk to .6. Review technical evidence and major blockers before .3; no automatic redesign.
 
 ## 0.9.4.3 — Arcanist & Artificer
 
@@ -57,7 +66,7 @@ Physical Android attempt moved forward from 0.10, optional baseline installation
 
 ## 0.9.4.6 — UX and roster playtest
 
-Nine cards, correct D09 unlocks/gifts/slots, clear 2–3 lines, readable mobile passive indicators, rank UI and eight slots. No production art. Structural checks all 27 selections at final revision, one human first-wave/first-market screen each; eight high-risk selections get two additional seeds through waves1–3 (Gatekeeper Maul; Arcanist Frost Lantern; Artificer Mines/Mortar; Blood Knight Orbit Blades; Penitent Sniper Rifle; Revenant Chain Lightning/Sticky Slime). 27+16=43 initial short runs, staged across implementation; reuse only still-applicable evidence. Address further risk incl Penitent Maul/Grave Robber Boomerang as needed. Record seed, SHA, kills, resources, HP, realization of ability, readability, input/feel, failures. Surviving by only running is not enough; viable opening and economy without mandatory rare drop. No heavy 27-opening balance simulator. Human experience vs automatic contract evidence separate. Candidate replacements require owner approval; no silent swap. Check campaign, boss and representative late/Endless.
+Nine cards, correct D09 unlocks/gifts/slots, clear 2–3 lines, readable mobile passive indicators, rank UI and eight slots. No production art. Structural checks all 27 selections at final revision, one human first-wave/first-market screen each; eight high-risk selections get two additional seeds through waves1–3 (Gatekeeper Maul; Arcanist Frost Lantern; Artificer Mines/Mortar; Blood Knight Orbit Blades; Penitent Sniper Rifle; Revenant Chain Lightning/Sticky Slime). 27+16=43 initial human screening runs remain the approved target; consolidate at .6 (functional nine-character alpha), earlier human runs optional and reusable only if still applicable. Operator allocation can be agreed later; not a requirement for the owner personally to perform all 43. Automated structural checks do not substitute for human evidence. Address further risk incl Penitent Maul/Grave Robber Boomerang as needed. Record seed, SHA, kills, resources, HP, realization of ability, readability, input/feel, failures. Surviving by only running is not enough; viable opening and economy without mandatory rare drop. No heavy 27-opening balance simulator. Human experience vs automatic contract evidence separate. Candidate replacements require owner approval; no silent swap. Check campaign, boss and representative late/Endless.
 
 ## 0.9.5 — Final technical acceptance
 
