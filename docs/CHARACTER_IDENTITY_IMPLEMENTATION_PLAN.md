@@ -9,8 +9,8 @@
 | R12 | Design Freeze | documentation | Approved |
 | G0 | CLOSED — recovery and pacing investigation; candidate rejected, residual risks accepted | High / diagnostic | Owner accepted 2026-12-18 |
 | 0.9.4.1 | Character Framework Revised — ACCEPTED | High / C | Owner accepted 2026-12-18 |
-| 0.9.4.2 | Wanderer, Gatekeeper & Poacher — NEXT | High / C | .1 accepted |
-| G1 | First Character Technical Check; optional owner playtest | focused / optional human | .2 accepted |
+| 0.9.4.2 | Wanderer, Gatekeeper & Poacher — ACCEPTED | High / C | Owner accepted 2026-12-18 |
+| G1 | NEXT — First Character Technical Check; optional owner playtest | focused / optional human | .2 accepted |
 | 0.9.4.3 | Arcanist & Artificer | High / C | G1 decision |
 | 0.9.4.4 | Blood Knight & Grave Robber | High / C | .3 accepted |
 | 0.9.4.5 | Penitent & Revenant | High / C | .4 accepted |
@@ -50,7 +50,9 @@ Save V2: verify recognized incompatible 88401 vs recovered 90401 payload, select
 
 Implement complete D01/D02/D09 profiles and Wanderer ID8; initial/default selection and new-profile unlock progression without relocking confirmed old access; remaining legacy identities stay functional pending their complete replacements. Minimal cards and feedback now, not final UX. SC02/03/06: Dodge/shield/shared immunity/actual-loss events, recharge bounds, K02 and R08/R13; mark acquire/retain/reacquire/life reuse, boss/elite, D/S/P and K12 composition, no targeting changes. Three starter options each, check initial profile and opening.
 
-## G1 — First Character Technical Check
+## G1 — First Character Technical Check (next)
+
+0.9.4.2 accepted by Project Owner on 2026-12-18 after independent review. Wanderer, Gatekeeper and Poacher complete within approved scope; remaining six retain legacy gameplay. Reported Focused 277/277, Core 602/602, nine starter openings to first market at one controlled seed, Windows x64 persistence/mark smoke 5/5. No independent Unity execution or human acceptance. Save V2 90402 preserves verified pre-D09 access; owner chose D09 without verified legacy evidence (returning zero-best players without journal may lose immediate ID2/3 access). Later catalog changes must preserve historical decoding and verified access. G1 is the next required technical gate; human play optional, no automatic .3 launch. Full, G2, Android and WebGL remain deferred. Global balance 0.10.
 
 Retain the gate after .2: use existing automated/controlled scenarios to compare first three identities at matching seeds/common weapons where feasible (Falchion Wanderer/Gatekeeper; Revolver Wanderer/Poacher). Record actual movement, mark access/uptime, shield recharge, effect visibility and opening/market viability where observable. Short owner playtest is optional, not a blocking prerequisite; if skipped mark subjective experience NOT RUN and explicitly carry risk to .6. Review technical evidence and major blockers before .3; no automatic redesign.
 
