@@ -12,8 +12,8 @@
 | 0.9.4.2 | Wanderer, Gatekeeper & Poacher — ACCEPTED | High / C | Owner accepted 2026-12-18 |
 | G1 | ACCEPTED — First Character Technical Check | focused / optional human | Owner accepted 2026-12-18 |
 | 0.9.4.3 | Arcanist & Artificer — ACCEPTED | High / C | Owner accepted 2026-12-18 |
-| 0.9.4.4 | Blood Knight & Grave Robber — NEXT | High / C | .3 accepted |
-| 0.9.4.5 | Penitent & Revenant | High / C | .4 accepted |
+| 0.9.4.4 | Blood Knight & Grave Robber — ACCEPTED | High / C | Owner accepted 2026-12-18 |
+| 0.9.4.5 | Penitent & Revenant — NEXT | High / C | .4 accepted |
 | G2 | Windows Structural & Performance Gate | diagnostic/human | .5 accepted |
 | 0.9.4.6 | Character UX & Roster Playtest | Medium / B | G2 decision |
 | 0.9.5 | Final Regression & Technical Acceptance | High / C | .6 accepted |
@@ -64,7 +64,9 @@ Retain the gate after .2: use existing automated/controlled scenarios to compare
 
 Implement D03/D04/D11 + D09. Test single-weapon D/S/P admission, Hex intrinsic S/Slime P, ordinary relic-first status ordering, expiry TR01, stronger/weaker refresh, global and per-life ICD, lethal/stale rejection, one non-consuming reaction, no recursion/double scaling. Network threshold/capsule, creation overlap, swept entry, no synthetic replacement/warp crossings, mark retention, K12, no device events, bounded performance. Minimal feedback; prioritize actual Mines/Mortar and Frost Lantern starts here. R25–R28/status and device conflicts.
 
-## 0.9.4.4 — Blood Knight & Grave Robber
+## 0.9.4.4 — Blood Knight & Grave Robber (accepted)
+
+0.9.4.4 accepted by Project Owner on 2026-12-18 after independent review. Blood Knight and Grave Robber complete within approved scope, seven of nine identities implemented; Penitent/Revenant retain legacy gameplay until .5. Reported Focused 291/291, Core 639/639 with all 621 prior full case names independently matched, six starter openings to first market at controlled seed 881, Windows x64 build and seven isolated processes passed. No independent Unity execution. Save V2 90404 preserves earlier profile decoders and verified LegacyAccess and introduces earned-wave entitlement. Next revision must preserve 90404 reconstruction, earned-wave field round-trip and historical entitlement transition checks. D09 fallback unchanged. Orbit Blades only one kill/12 coins in both controlled openings; DIG label lag after abrupt diagnostic reposition; natural Blood activation and unaided cache discovery unmeasured. Carry these to .6 alongside G0/G1/.3 limitations; no automatic replacement/balance change. G2/Full/human/Android/WebGL deferred; global balance 0.10. Next .5 Penitent and Revenant.
 
 Implement D05/D06/D13 + D09. Actual HP observation, Leech budget/fractions, full HP, R12/K09/K11/B01/B02/I33/R05, expiry and snapshot, no diversion. Cache reachable deterministic placement/contact/early completion, one successful reward only, no physical procs; exact free Reroll entitlement through reward/market restore, locks, sold gaps, disabled refresh, first successful count advance, RNG/transaction failure/retry, Finish/Continue. Version actual incompatible payload changes, preserve .1 reset policy. Minimal feedback and opening checks.
 
