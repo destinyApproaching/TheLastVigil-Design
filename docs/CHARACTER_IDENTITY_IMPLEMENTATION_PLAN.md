@@ -11,8 +11,8 @@
 | 0.9.4.1 | Character Framework Revised — ACCEPTED | High / C | Owner accepted 2026-12-18 |
 | 0.9.4.2 | Wanderer, Gatekeeper & Poacher — ACCEPTED | High / C | Owner accepted 2026-12-18 |
 | G1 | ACCEPTED — First Character Technical Check | focused / optional human | Owner accepted 2026-12-18 |
-| 0.9.4.3 | Arcanist & Artificer — NEXT | High / C | G1 accepted |
-| 0.9.4.4 | Blood Knight & Grave Robber | High / C | .3 accepted |
+| 0.9.4.3 | Arcanist & Artificer — ACCEPTED | High / C | Owner accepted 2026-12-18 |
+| 0.9.4.4 | Blood Knight & Grave Robber — NEXT | High / C | .3 accepted |
 | 0.9.4.5 | Penitent & Revenant | High / C | .4 accepted |
 | G2 | Windows Structural & Performance Gate | diagnostic/human | .5 accepted |
 | 0.9.4.6 | Character UX & Roster Playtest | Medium / B | G2 decision |
@@ -58,7 +58,9 @@ G1 technical PASS accepted by Project Owner on 2026-12-18 with residual risks. A
 
 Retain the gate after .2: use existing automated/controlled scenarios to compare first three identities at matching seeds/common weapons where feasible (Falchion Wanderer/Gatekeeper; Revolver Wanderer/Poacher). Record actual movement, mark access/uptime, shield recharge, effect visibility and opening/market viability where observable. Short owner playtest is optional, not a blocking prerequisite; if skipped mark subjective experience NOT RUN and explicitly carry risk to .6. Review technical evidence and major blockers before .3; no automatic redesign.
 
-## 0.9.4.3 — Arcanist & Artificer
+## 0.9.4.3 — Arcanist & Artificer (accepted)
+
+0.9.4.3 accepted by Project Owner on 2026-12-18 after independent review. Arcanist and Artificer complete within approved scope, five of nine identities implemented; remaining four retain coherent legacy gameplay. Reported Focused 355/355, Core 621/621 with all 602 prior case names independently matched, six starter openings to first market at controlled seed 881, Windows x64 build and eight isolated processes passed. No independent Unity execution. Save V2 90403 preserves 88401/90401/90402 historical decoding and verified LegacyAccess. D09 fallback unchanged. Preserve 90403 reconstruction in the next revision. Reaction flash not captured; overlapping Network rings and unreported displacement indistinguishable from normal motion remain documented limitations for subsequent validation/.6. G0/G1 risks unchanged. Full, G2, human screening, Android/WebGL deferred; global balance 0.10. Next .4 Blood Knight and Grave Robber.
 
 Implement D03/D04/D11 + D09. Test single-weapon D/S/P admission, Hex intrinsic S/Slime P, ordinary relic-first status ordering, expiry TR01, stronger/weaker refresh, global and per-life ICD, lethal/stale rejection, one non-consuming reaction, no recursion/double scaling. Network threshold/capsule, creation overlap, swept entry, no synthetic replacement/warp crossings, mark retention, K12, no device events, bounded performance. Minimal feedback; prioritize actual Mines/Mortar and Frost Lantern starts here. R25–R28/status and device conflicts.
 
