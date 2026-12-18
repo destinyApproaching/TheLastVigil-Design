@@ -13,8 +13,8 @@
 | G1 | ACCEPTED — First Character Technical Check | focused / optional human | Owner accepted 2026-12-18 |
 | 0.9.4.3 | Arcanist & Artificer — ACCEPTED | High / C | Owner accepted 2026-12-18 |
 | 0.9.4.4 | Blood Knight & Grave Robber — ACCEPTED | High / C | Owner accepted 2026-12-18 |
-| 0.9.4.5 | Penitent & Revenant — NEXT | High / C | .4 accepted |
-| G2 | Windows Structural & Performance Gate | diagnostic/human | .5 accepted |
+| 0.9.4.5 | Penitent & Revenant — ACCEPTED | High / C | Owner accepted 2026-12-18 |
+| G2 | NEXT — Windows Structural & Performance Gate | diagnostic/human | .5 accepted |
 | 0.9.4.6 | Character UX & Roster Playtest | Medium / B | G2 decision |
 | 0.9.5 | Final Regression & Technical Acceptance | High / C | .6 accepted |
 | 0.10 | Global Balance & Extensive Gameplay Testing | separate | 0.9 accepted |
@@ -70,7 +70,9 @@ Implement D03/D04/D11 + D09. Test single-weapon D/S/P admission, Hex intrinsic S
 
 Implement D05/D06/D13 + D09. Actual HP observation, Leech budget/fractions, full HP, R12/K09/K11/B01/B02/I33/R05, expiry and snapshot, no diversion. Cache reachable deterministic placement/contact/early completion, one successful reward only, no physical procs; exact free Reroll entitlement through reward/market restore, locks, sold gaps, disabled refresh, first successful count advance, RNG/transaction failure/retry, Finish/Continue. Version actual incompatible payload changes, preserve .1 reset policy. Minimal feedback and opening checks.
 
-## 0.9.4.5 — Penitent & Revenant
+## 0.9.4.5 — Penitent & Revenant (accepted)
+
+0.9.4.5 accepted by Project Owner on 2026-12-18 after independent review. All nine D09 identities implemented and technically accepted; final human/UX, integrated and balance acceptance remain open. Reported Focused 292/292, Core 652/652 with all 639 prior full case names independently matched, six starter openings to first market at seed 881 and five isolated Windows processes. No independent Unity execution. Save V2 90405 preserves earlier profiles, 90404 earned-wave layout and historical transitions, verified LegacyAccess and per-copy rank transactions. K08 selected-copy strength includes applicable D12 multiplier once; Revenant echo tested, active Blood/K08 source-reviewed only, targeted Blood and differently ranked Penitent echo regressions pending subsequent technical validation. Sniper wallet and Chain Lightning kill/wallet variance, staged rather than natural Endless/IV affordability, small rank HUD label and generic merge warning remain limitations. Carry these and G0/G1/.3/.4 risks forward. G2 next: Windows structural/performance and allocation positive-control revalidation, sustained combat evidence; no implied mobile acceptance. Human screening .6, integrated Full .9.5, global balance 0.10, Android/WebGL deferred.
 
 Implement D07/D08/D12 + D09. Shared applicable intrinsic strength, five archetypes and all 25 definitions audited, Hex base/cap/storage distinctions, no double scaling, fixed clocks/common budgets, K04/K05/K06/K08 and Silent Forge. Atomic per-copy IV rank/Gold/Discount/restore, safe representable bounds, no smelt or point residue, no paid-basis rank increase, free dual copies merge/sale. Stable legal capacity and full eight-slot UI usability. Test both low-tier starts and representative Endless, no global balance. Version incompatible payload changes. Minimal readable rank/slot feedback.
 
