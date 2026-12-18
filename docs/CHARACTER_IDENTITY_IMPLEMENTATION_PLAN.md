@@ -16,8 +16,8 @@
 | 0.9.4.5 | Penitent & Revenant — ACCEPTED | High / C | Owner accepted 2026-12-18 |
 | G2 | Windows Structural & Performance Gate — ACCEPTED with residual risks | High / C | Owner accepted 2026-12-18 |
 | 0.9.4.6 | Character UX & Roster Playtest — ACCEPTED with residual risks | High / C (amended) | Owner accepted 2026-12-18 |
-| 0.9.5 | NEXT — Final Regression & Technical Acceptance | High / C | .6 accepted |
-| 0.10 | Global Balance & Extensive Gameplay Testing | separate | 0.9 accepted |
+| 0.9.5 | Final Regression & Technical Acceptance — ACCEPTED with residual risks | High / C | Owner accepted 2026-12-18 |
+| 0.10 | Global Balance & Extensive Gameplay Testing — DESIGN ACTIVE | separate | 0.9 technically closed |
 
 ## G0 — Recovery & Combat Pacing / Spawn Diagnostics
 
@@ -91,6 +91,8 @@ Nine cards, correct D09 unlocks/gifts/slots, clear 2–3 lines, readable mobile 
 ## 0.9.5 — Final technical acceptance
 
 One integrated Full on final tested revision; retain 914 historical baseline case identities except explicitly documented intentional legacy replacements with equivalent invariant coverage. Reconcile names not just counts, test SC01–SC06 and targeted catalog conflicts, five archetypes, 27 profiles, deterministic persistence. Windows x64 build and isolated process restart, viewport/UX checks on Windows, G2 Windows performance/allocations. Android ARM64 and WebGL builds and device/browser checks deferred until owner reauthorization; not passed by Windows. Any remaining allocation blocker requires explicit disposition. No gameplay-critical unresolved defects; owner gameplay screening separate, global balance and release acceptance remain open. No routine repeated Full; earlier Full only when justified by risk and separately authorized.
+
+**0.9.5 / Character Identity technical closure (2026-12-18).** Project Owner explicitly accepted with residual risks after independent review and authorized 0.10 design only. Full reported 999/999 (360 EditMode, 639 PlayMode), 911/914 historical names retained plus three equivalent D09 substitutions; all 655 .6 Core identities retained. No game code or test changes. 27 profiles, 25 weapons and 82 catalog entries covered. 23 isolated Windows stock processes and three staged rendered 75-second probes; ordinary eight-Orbit 59.851 FPS, p99 17.4046 ms at 720p/60 cap; no sampled active residue. Not independent execution or sustained/mobile evidence. Ordinary-player allocation bytes BLOCKED, thread counter invalid; earlier stalls/interruption, missing counters, shutdown residuals, tags and reproducibility remain accepted limitations. 43 formal human rows deferred, not passed; Orbit Reach/Area, weapon viability, sparse W4–6 and saturation W7–8, economy and progression, readability open. Android/WebGL DEFERRED/NOT RUN. Windows-scoped technical closure only. No balance, fun or release acceptance. 0.10 design active; implementation and tuning need separate approval.
 
 ## Workflow and evidence
 
