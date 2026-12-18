@@ -15,8 +15,8 @@
 | 0.9.4.4 | Blood Knight & Grave Robber — ACCEPTED | High / C | Owner accepted 2026-12-18 |
 | 0.9.4.5 | Penitent & Revenant — ACCEPTED | High / C | Owner accepted 2026-12-18 |
 | G2 | Windows Structural & Performance Gate — ACCEPTED with residual risks | High / C | Owner accepted 2026-12-18 |
-| 0.9.4.6 | NEXT — Character UX & Roster Playtest | Medium / B | G2 accepted |
-| 0.9.5 | Final Regression & Technical Acceptance | High / C | .6 accepted |
+| 0.9.4.6 | Character UX & Roster Playtest — ACCEPTED with residual risks | High / C (amended) | Owner accepted 2026-12-18 |
+| 0.9.5 | NEXT — Final Regression & Technical Acceptance | High / C | .6 accepted |
 | 0.10 | Global Balance & Extensive Gameplay Testing | separate | 0.9 accepted |
 
 ## G0 — Recovery & Combat Pacing / Spawn Diagnostics
@@ -85,6 +85,8 @@ Under the Windows-only policy, compare six-slot Wanderer control with Revenant e
 ## 0.9.4.6 — UX and roster playtest
 
 Nine cards, correct D09 unlocks/gifts/slots, clear 2–3 lines, readable mobile passive indicators, rank UI and eight slots. No production art. Structural checks all 27 selections at final revision, one human first-wave/first-market screen each; eight high-risk selections get two additional seeds through waves1–3 (Gatekeeper Maul; Arcanist Frost Lantern; Artificer Mines/Mortar; Blood Knight Orbit Blades; Penitent Sniper Rifle; Revenant Chain Lightning/Sticky Slime). 27+16=43 initial human screening runs remain the approved target; consolidate at .6 (functional nine-character alpha), earlier human runs optional and reusable only if still applicable. Operator allocation can be agreed later; not a requirement for the owner personally to perform all 43. Automated structural checks do not substitute for human evidence. Address further risk incl Penitent Maul/Grave Robber Boomerang as needed. Record seed, SHA, kills, resources, HP, realization of ability, readability, input/feel, failures. Surviving by only running is not enough; viable opening and economy without mandatory rare drop. No heavy 27-opening balance simulator. Human experience vs automatic contract evidence separate. Candidate replacements require owner approval; no silent swap. Check campaign, boss and representative late/Endless.
+
+**0.9.4.6 technical acceptance (2026-12-18).** Owner accepted the amended functional alpha with residual risks after independent review and qualitative close-range recheck. Nine cards, DIG, rank and merge feedback improved. Orbit Blades sweeps tip, middle and heel of a 0.96 m inward radial span; base touching contact 0/36→36/36 in controlled probes, owner confirms close-range hits. Positive Reach/small Area can reopen gaps. Reported Focused 9/9, Core 655/655, 27 structural openings, 176 automated attempts/435 waves/52 defeats, 43 scenarios attempted before/after. 131 first-series W2+ damage rows unavailable; multi-wave repeats performed. No independent execution. H14 qualitative only; 43 formal human rows deferred to 0.10, not passed. Orbit viability, Mines/Mortar/Sniper, W4–6 sparse pressure, W7–8 saturation, collection/replay variance, readability and natural IV+ affordability remain open. No spawn/economy/save revision change. Eight-blade Editor cost 28.23→110.08 µs/step; not player performance proof. G2 ordinary-player allocations BLOCKED. Next .9.5 integrated Full, Windows only; Android/WebGL deferred. Global balance .10.
 
 ## 0.9.5 — Final technical acceptance
 
