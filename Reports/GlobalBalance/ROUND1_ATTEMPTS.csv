@@ -1,0 +1,177 @@
+build,series,run,source,policy,seed,danger,calling,starter,goal,market,outcome,notRun,processSec,combatSec,hp,damage,dps,paid,paidPerSec,picked,wallet,legal,firstInnate
+B,first,Avoid,H14,E,32014,0,Blood Knight,Orbit Blades,7,7,MARKET 7,,222.23,215.0,30,NA,NA,31,0.144,27,44,5,reserve5 active4.01
+B,first,E1,H22,E,32022,0,Revenant,Automatic Rifle,8,8,MARKET 8,,263.28,255.0,33,NA,NA,392,1.537,121,281,5,copies 2
+B,first,E2,R07,E,32034,0,Revenant,Chain Lightning,8,8,MARKET 8,,262.36,255.0,35,NA,NA,493,1.933,238,468,5,copies 2
+B,first,E3,R15,E,32042,0,Revenant,Chain Lightning,8,8,MARKET 8,,269.3,255.0,44,NA,NA,556,2.18,163,369,5,copies 2
+B,first,EH02,H02,E,32002,0,Gatekeeper,Maul,1,1,MARKET 1,,25.05,20.0,32,120,6.0,12,0.6,7,19,3,block1 refill0
+B,first,EH09,H09,E,32009,0,Arcanist,Frost Lantern,1,1,MARKET 1,,25.05,20.0,26,210,10.5,21,1.05,2,14,1,switch0 reactionLossEvents0
+B,first,EH11,H11,E,32011,0,Artificer,Mines,1,0,DEFEAT W1,,16.03,10.523,0,90,8.552,9,0.855,5,,,link9.66 markedFrames373
+B,first,EH12,H12,E,32012,0,Artificer,Mortar,1,1,MARKET 1,,25.05,20.0,22,270,13.5,27,1.35,11,23,5,link19.14 markedFrames149
+B,first,EH20,H20,E,32020,0,Penitent,Sniper Rifle,1,1,MARKET 1,,25.06,20.0,22,170,8.5,17,0.85,8,20,5,no IV
+B,first,EH23,H23,E,32023,0,Revenant,Chain Lightning,1,1,MARKET 1,,26.06,20.0,18,340,17.0,34,1.7,6,18,3,copies 2
+B,first,EH24,H24,E,32024,0,Revenant,Sticky Slime,1,1,MARKET 1,,25.05,20.0,26,300,15.0,30,1.5,7,19,4,copies 2
+B,first,ER03,R03,E,32030,0,Artificer,Mines,1,1,MARKET 1,,27.09,20.0,12,210,10.5,21,1.05,12,24,5,link19.16 markedFrames476
+B,first,ER06,R06,E,32033,0,Penitent,Sniper Rifle,1,1,MARKET 1,,27.08,20.0,26,170,8.5,17,0.85,5,17,4,no IV
+B,first,ER11,R11,E,32038,0,Artificer,Mines,1,1,MARKET 1,,26.97,20.0,22,170,8.5,17,0.85,8,20,5,link19.17 markedFrames9
+B,first,ER14,R14,E,32041,0,Penitent,Sniper Rifle,1,1,MARKET 1,,27.06,20.0,22,170,8.5,17,0.85,5,17,3,no IV
+B,first,H01,H01,C,32001,0,Gatekeeper,Falchion,1,1,MARKET 1,,25.03,20.0,34,340,17.0,34,1.7,32,44,5,block1 refill0
+B,first,H02,H02,C,32002,0,Gatekeeper,Maul,1,1,MARKET 1,,25.06,20.0,34,330,16.5,33,1.65,32,44,5,block2 refill1
+B,first,H03,H03,C,32003,0,Gatekeeper,Frying Pan,1,1,MARKET 1,,25.05,20.0,32,330,16.5,33,1.65,31,43,5,block0 refill0
+B,first,H04,H04,C,32004,0,Poacher,Pike,1,1,MARKET 1,,26.06,20.0,23,310,15.5,31,1.55,30,42,5,prey1
+B,first,H05,H05,C,32005,0,Poacher,Automatic Rifle,1,1,MARKET 1,,26.05,20.0,19,300,15.0,30,1.5,25,37,5,prey1
+B,first,H06,H06,C,32006,0,Poacher,Revolver,1,1,MARKET 1,,26.05,20.0,27,360,18.0,36,1.8,20,32,5,prey1
+B,first,H07,H07,C,32007,0,Arcanist,Laser,1,1,MARKET 1,,25.05,20.0,26,370,18.5,37,1.85,10,22,5,switch18 reactionLossEvents0
+B,first,H08,H08,C,32008,0,Arcanist,Chain Lightning,1,1,MARKET 1,,26.06,20.0,26,360,18.0,36,1.8,31,43,5,switch0 reactionLossEvents0
+B,first,H09,H09,C,32009,0,Arcanist,Frost Lantern,1,1,MARKET 1,,26.5,20.0,27,350,17.5,35,1.75,34,51,5,switch0 reactionLossEvents0
+B,first,H10,H10,C,32010,0,Artificer,Turret,1,1,MARKET 1,,26.06,20.0,6,300,15.0,30,1.5,25,37,5,link18.83 markedFrames590
+B,first,H11,H11,C,32011,0,Artificer,Mines,1,0,DEFEAT W1,,21.06,15.39,0,230,14.945,23,1.494,23,,,link14.54 markedFrames290
+B,first,H12,H12,C,32012,0,Artificer,Mortar,1,1,MARKET 1,,25.06,20.0,21,350,17.5,35,1.75,33,45,5,link18.83 markedFrames531
+B,first,H13,H13,C,32013,0,Blood Knight,Fists,1,1,MARKET 1,,26.08,20.0,32,338,16.9,33,1.65,33,50,5,reserve12 active3.27
+B,first,H14,H14,C,32014,0,Blood Knight,Orbit Blades,1,0,DEFEAT W1,,17.05,12.333,0,110,8.92,7,0.568,6,,,reserve5 active0.60
+B,first,H15,H15,C,32015,0,Blood Knight,Falchion,1,1,MARKET 1,,25.05,20.0,32,320,16.0,32,1.6,32,44,5,reserve2 active0.00
+B,first,H16,H16,C,32016,0,Grave Robber,Slingshot,1,1,MARKET 1,,25.05,20.0,18,330,16.5,33,1.65,26,41,5,site1 dig0.80 free1
+B,first,H17,H17,C,32017,0,Grave Robber,Shotgun,1,1,MARKET 1,,25.05,20.0,18,215,10.75,19,0.95,19,34,5,site1 dig0.80 free1
+B,first,H18,H18,C,32018,0,Grave Robber,Boomerang,1,1,MARKET 1,,26.8,20.0,16,300,15.0,30,1.5,24,39,5,site1 dig0.80 free1
+B,first,H19,H19,C,32019,0,Penitent,Maul,1,1,MARKET 1,,28.33,20.0,23,330,16.5,33,1.65,32,44,5,no IV
+B,first,H20,H20,C,32020,0,Penitent,Sniper Rifle,1,1,MARKET 1,,30.22,20.0,6,170,8.5,17,0.85,17,29,5,no IV
+B,first,H21,H21,C,32021,0,Penitent,Laser,1,1,MARKET 1,,26.66,20.0,27,370,18.5,37,1.85,21,33,5,no IV
+B,first,H22,H22,C,32022,0,Revenant,Automatic Rifle,1,1,MARKET 1,,25.66,20.0,26,380,19.0,38,1.9,18,30,5,copies 2
+B,first,H23,H23,C,32023,0,Revenant,Chain Lightning,1,1,MARKET 1,,28.84,20.0,26,368,18.4,35,1.75,25,37,5,copies 2
+B,first,H24,H24,C,32024,0,Revenant,Sticky Slime,1,1,MARKET 1,,26.02,20.0,27,360,18.0,36,1.8,25,37,5,copies 2
+B,first,H25,H25,C,32025,0,Wanderer,Falchion,1,1,MARKET 1,,32.23,20.0,35,330,16.5,33,1.65,31,58,5,none
+B,first,H26,H26,C,32026,0,Wanderer,Revolver,1,1,MARKET 1,,25.02,20.0,34,370,18.5,37,1.85,7,19,3,none
+B,first,H27,H27,C,32027,0,Wanderer,Laser,1,1,MARKET 1,,34.17,20.0,35,350,17.5,35,1.75,21,33,5,none
+B,first,Long,H14,C,32014,0,Blood Knight,Orbit Blades,7,2,DEFEAT W3,W4|W5|W6|W7,65.08,59.102,0,NA,NA,95,1.607,80,,,reserve5 active8.02
+B,first,P1,H22,C,32022,0,Revenant,Automatic Rifle,8,2,DEFEAT W3,W4|W5|W6|W7|W8,72.11,65.406,0,NA,NA,95,1.452,56,,,copies 2
+B,first,P2,R07,C,32034,0,Revenant,Chain Lightning,8,8,MARKET 8,,263.28,255.0,34,NA,NA,556,2.18,510,631,5,copies 2
+B,first,P3,R15,C,32042,0,Revenant,Chain Lightning,8,8,MARKET 8,,271.2,255.0,47,NA,NA,581,2.278,499,616,5,copies 2
+B,first,R01,R01,C,32028,0,Gatekeeper,Maul,3,3,MARKET 3,,83.5,75.0,45,NA,NA,149,1.987,138,154,5,block0 refill0
+B,first,R02,R02,C,32029,0,Arcanist,Frost Lantern,3,1,DEFEAT W2,W3,37.3,30.644,0,NA,NA,44,1.436,42,,,switch0 reactionLossEvents0
+B,first,R03,R03,C,32030,0,Artificer,Mines,3,0,DEFEAT W1,W2|W3,22.17,15.766,0,230,14.588,23,1.459,23,,,link14.52 markedFrames299
+B,first,R04,R04,C,32031,0,Artificer,Mortar,3,1,DEFEAT W2,W3,47.09,41.23,0,NA,NA,68,1.649,64,,,link18.42 markedFrames533
+B,first,R05,R05,C,32032,0,Blood Knight,Orbit Blades,3,1,DEFEAT W2,W3,47.08,40.774,0,NA,NA,50,1.226,47,,,reserve9 active8.14
+B,first,R06,R06,C,32033,0,Penitent,Sniper Rifle,3,0,DEFEAT W1,W2|W3,18.08,11.81,0,100,8.467,10,0.847,9,,,no IV
+B,first,R07,R07,C,32034,0,Revenant,Chain Lightning,3,3,MARKET 3,,85.38,75.0,31,NA,NA,151,2.013,108,142,5,copies 2
+B,first,R08,R08,C,32035,0,Revenant,Sticky Slime,3,3,MARKET 3,,82.08,75.0,30,NA,NA,155,2.067,105,135,5,copies 2
+B,first,R09,R09,C,32036,0,Gatekeeper,Maul,3,3,MARKET 3,,102.78,75.0,24,NA,NA,148,1.973,139,171,5,block1 refill0
+B,first,R10,R10,C,32037,0,Arcanist,Frost Lantern,3,3,MARKET 3,,92.62,75.0,19,NA,NA,152,2.027,146,161,5,switch0 reactionLossEvents0
+B,first,R11,R11,C,32038,0,Artificer,Mines,3,0,DEFEAT W1,W2|W3,38.89,18.727,0,290,15.486,29,1.549,29,,,link17.80 markedFrames135
+B,first,R12,R12,C,32039,0,Artificer,Mortar,3,1,DEFEAT W2,W3,45.08,34.368,0,NA,NA,52,1.513,50,,,link17.79 markedFrames397
+B,first,R13,R13,C,32040,0,Blood Knight,Orbit Blades,3,0,DEFEAT W1,W2|W3,33.53,17.447,0,234,13.412,21,1.204,14,,,reserve5 active5.01
+B,first,R14,R14,C,32041,0,Penitent,Sniper Rifle,3,2,DEFEAT W3,,74.05,62.235,0,NA,NA,83,1.334,75,,,no IV
+B,first,R15,R15,C,32042,0,Revenant,Chain Lightning,3,3,MARKET 3,,82.67,75.0,16,NA,NA,155,2.067,129,168,5,copies 2
+B,first,R16,R16,C,32043,0,Revenant,Sticky Slime,3,1,DEFEAT W2,W3,42.11,35.76,0,NA,NA,57,1.594,47,,,copies 2
+A,first,Avoid,H14,E,32014,0,Blood Knight,Orbit Blades,7,7,MARKET 7,,223.86,215.0,28,NA,NA,69,0.321,63,95,3,reserve5 active4.00
+A,first,E1,H22,E,32022,0,Revenant,Automatic Rifle,8,8,MARKET 8,,264.81,255.0,28,NA,NA,395,1.549,124,287,5,copies 2
+A,first,E2,R07,E,32034,0,Revenant,Chain Lightning,8,8,MARKET 8,,265.77,255.0,35,NA,NA,507,1.988,240,465,5,copies 2
+A,first,E3,R15,E,32042,0,Revenant,Chain Lightning,8,8,MARKET 8,,262.31,255.0,44,NA,NA,544,2.133,163,368,5,copies 2
+A,first,EH02,H02,E,32002,0,Gatekeeper,Maul,1,1,MARKET 1,,25.05,20.0,32,120,6.0,12,0.6,6,18,2,block1 refill0
+A,first,EH09,H09,E,32009,0,Arcanist,Frost Lantern,1,1,MARKET 1,,25.05,20.0,26,210,10.5,21,1.05,3,15,2,switch0 reactionLossEvents0
+A,first,EH11,H11,E,32011,0,Artificer,Mines,1,1,MARKET 1,,25.05,20.0,4,220,11.0,22,1.1,15,27,5,link19.16 markedFrames206
+A,first,EH12,H12,E,32012,0,Artificer,Mortar,1,1,MARKET 1,,25.05,20.0,18,270,13.5,27,1.35,11,23,5,link19.15 markedFrames156
+A,first,EH20,H20,E,32020,0,Penitent,Sniper Rifle,1,1,MARKET 1,,26.06,20.0,18,170,8.5,17,0.85,10,22,5,no IV
+A,first,EH23,H23,E,32023,0,Revenant,Chain Lightning,1,1,MARKET 1,,25.05,20.0,26,328,16.4,31,1.55,5,17,2,copies 2
+A,first,EH24,H24,E,32024,0,Revenant,Sticky Slime,1,1,MARKET 1,,26.05,20.0,26,300,15.0,30,1.5,7,19,4,copies 2
+A,first,ER03,R03,E,32030,0,Artificer,Mines,1,1,MARKET 1,,26.08,20.0,12,190,9.5,19,0.95,12,24,5,link19.14 markedFrames552
+A,first,ER06,R06,E,32033,0,Penitent,Sniper Rifle,1,1,MARKET 1,,26.06,20.0,22,170,8.5,17,0.85,7,19,4,no IV
+A,first,ER11,R11,E,32038,0,Artificer,Mines,1,1,MARKET 1,,26.06,20.0,22,170,8.5,17,0.85,8,20,5,link19.15 markedFrames8
+A,first,ER14,R14,E,32041,0,Penitent,Sniper Rifle,1,1,MARKET 1,,26.06,20.0,26,170,8.5,17,0.85,5,17,3,no IV
+A,first,H01,H01,C,32001,0,Gatekeeper,Falchion,1,1,MARKET 1,,26.05,20.0,33,340,17.0,34,1.7,30,42,5,block1 refill1
+A,first,H02,H02,C,32002,0,Gatekeeper,Maul,1,1,MARKET 1,,26.06,20.0,34,340,17.0,34,1.7,31,43,5,block1 refill0
+A,first,H03,H03,C,32003,0,Gatekeeper,Frying Pan,1,1,MARKET 1,,26.06,20.0,28,330,16.5,33,1.65,31,43,5,block1 refill1
+A,first,H04,H04,C,32004,0,Poacher,Pike,1,1,MARKET 1,,26.06,20.0,27,320,16.0,32,1.6,32,44,5,prey1
+A,first,H05,H05,C,32005,0,Poacher,Automatic Rifle,1,1,MARKET 1,,26.08,20.0,15,302,15.1,29,1.45,26,38,5,prey1
+A,first,H06,H06,C,32006,0,Poacher,Revolver,1,1,MARKET 1,,26.06,20.0,27,360,18.0,36,1.8,24,41,5,prey1
+A,first,H07,H07,C,32007,0,Arcanist,Laser,1,1,MARKET 1,,26.08,20.0,26,370,18.5,37,1.85,10,22,5,switch18 reactionLossEvents0
+A,first,H08,H08,C,32008,0,Arcanist,Chain Lightning,1,1,MARKET 1,,26.06,20.0,26,350,17.5,35,1.75,27,39,5,switch0 reactionLossEvents0
+A,first,H09,H09,C,32009,0,Arcanist,Frost Lantern,1,1,MARKET 1,,26.08,20.0,23,340,17.0,34,1.7,31,48,5,switch0 reactionLossEvents0
+A,first,H10,H10,C,32010,0,Artificer,Turret,1,1,MARKET 1,,26.06,20.0,20,250,12.5,25,1.25,18,30,5,link18.78 markedFrames750
+A,first,H11,H11,C,32011,0,Artificer,Mines,1,0,DEFEAT W1,,22.05,16.535,0,250,15.119,25,1.512,25,,,link15.68 markedFrames413
+A,first,H12,H12,C,32012,0,Artificer,Mortar,1,1,MARKET 1,,26.06,20.0,17,330,16.5,33,1.65,33,45,5,link18.83 markedFrames547
+A,first,H13,H13,C,32013,0,Blood Knight,Fists,1,1,MARKET 1,,26.06,20.0,30,336,16.8,33,1.65,32,49,5,reserve5 active8.01
+A,first,H14,H14,C,32014,0,Blood Knight,Orbit Blades,1,1,MARKET 1,,46.16,20.0,31,318,15.9,31,1.55,31,43,5,reserve8 active8.01
+A,first,H15,H15,C,32015,0,Blood Knight,Falchion,1,1,MARKET 1,,26.08,20.0,32,340,17.0,34,1.7,34,46,5,reserve4 active0.30
+A,first,H16,H16,C,32016,0,Grave Robber,Slingshot,1,1,MARKET 1,,26.06,20.0,22,320,16.0,32,1.6,26,41,5,site1 dig0.80 free1
+A,first,H17,H17,C,32017,0,Grave Robber,Shotgun,1,1,MARKET 1,,26.06,20.0,18,220,11.0,20,1.0,17,32,5,site1 dig0.80 free1
+A,first,H18,H18,C,32018,0,Grave Robber,Boomerang,1,1,MARKET 1,,26.06,20.0,12,260,13.0,26,1.3,22,37,5,site1 dig0.80 free1
+A,first,H19,H19,C,32019,0,Penitent,Maul,1,1,MARKET 1,,25.05,20.0,23,310,15.5,31,1.55,31,43,5,no IV
+A,first,H20,H20,C,32020,0,Penitent,Sniper Rifle,1,0,DEFEAT W1,,16.05,10.535,0,90,8.543,9,0.854,8,,,no IV
+A,first,H21,H21,C,32021,0,Penitent,Laser,1,1,MARKET 1,,26.08,20.0,27,380,19.0,38,1.9,19,31,5,no IV
+A,first,H22,H22,C,32022,0,Revenant,Automatic Rifle,1,1,MARKET 1,,26.06,20.0,26,390,19.5,39,1.95,2,14,3,copies 2
+A,first,H23,H23,C,32023,0,Revenant,Chain Lightning,1,1,MARKET 1,,26.06,20.0,26,349,17.45,34,1.7,18,30,5,copies 2
+A,first,H24,H24,C,32024,0,Revenant,Sticky Slime,1,1,MARKET 1,,25.05,20.0,27,340,17.0,34,1.7,25,37,5,copies 2
+A,first,H25,H25,C,32025,0,Wanderer,Falchion,1,1,MARKET 1,,26.05,20.0,36,340,17.0,34,1.7,31,43,5,none
+A,first,H26,H26,C,32026,0,Wanderer,Revolver,1,1,MARKET 1,,25.05,20.0,34,370,18.5,37,1.85,7,19,3,none
+A,first,H27,H27,C,32027,0,Wanderer,Laser,1,1,MARKET 1,,26.06,20.0,30,357,17.85,35,1.75,17,29,5,none
+A,first,Long,H14,C,32014,0,Blood Knight,Orbit Blades,7,3,DEFEAT W4,W5|W6|W7,103.74,94.789,0,NA,NA,149,1.572,149,,,reserve6 active8.01
+A,first,P1,H22,C,32022,0,Revenant,Automatic Rifle,8,1,DEFEAT W2,W3|W4|W5|W6|W7|W8,52.53,33.444,0,NA,NA,49,1.465,11,,,copies 2
+A,first,P2,R07,C,32034,0,Revenant,Chain Lightning,8,8,MARKET 8,,264.78,255.0,37,NA,NA,554,2.173,529,635,5,copies 2
+A,first,P3,R15,C,32042,0,Revenant,Chain Lightning,8,8,MARKET 8,,263.34,255.0,47,NA,NA,585,2.294,491,597,5,copies 2
+A,first,R01,R01,C,32028,0,Gatekeeper,Maul,3,3,MARKET 3,,81.12,75.0,45,NA,NA,150,2.0,145,156,5,block0 refill0
+A,first,R02,R02,C,32029,0,Arcanist,Frost Lantern,3,1,DEFEAT W2,W3,43.08,37.19,0,NA,NA,63,1.694,59,,,switch0 reactionLossEvents0
+A,first,R03,R03,C,32030,0,Artificer,Mines,3,0,DEFEAT W1,W2|W3,24.05,18.443,0,280,15.182,28,1.518,28,,,link17.40 markedFrames496
+A,first,R04,R04,C,32031,0,Artificer,Mortar,3,0,DEFEAT W1,W2|W3,25.06,19.874,0,320,16.102,32,1.61,32,,,link12.87 markedFrames483
+A,first,R05,R05,C,32032,0,Blood Knight,Orbit Blades,3,3,MARKET 3,,81.12,75.0,32,NA,NA,125,1.667,120,125,5,reserve8 active10.88
+A,first,R06,R06,C,32033,0,Penitent,Sniper Rifle,3,0,DEFEAT W1,W2|W3,17.05,11.919,0,100,8.39,10,0.839,9,,,no IV
+A,first,R07,R07,C,32034,0,Revenant,Chain Lightning,3,3,MARKET 3,,81.12,75.0,31,NA,NA,151,2.013,134,156,5,copies 2
+A,first,R08,R08,C,32035,0,Revenant,Sticky Slime,3,3,MARKET 3,,81.12,75.0,30,NA,NA,153,2.04,105,136,5,copies 2
+A,first,R09,R09,C,32036,0,Gatekeeper,Maul,3,3,MARKET 3,,81.11,75.0,30,NA,NA,150,2.0,144,171,5,block2 refill1
+A,first,R10,R10,C,32037,0,Arcanist,Frost Lantern,3,3,MARKET 3,,81.12,75.0,30,NA,NA,151,2.013,136,148,5,switch0 reactionLossEvents0
+A,first,R11,R11,C,32038,0,Artificer,Mines,3,0,DEFEAT W1,W2|W3,23.06,17.351,0,280,16.137,28,1.614,27,,,link16.42 markedFrames249
+A,first,R12,R12,C,32039,0,Artificer,Mortar,3,2,DEFEAT W3,,67.11,61.525,0,NA,NA,109,1.772,90,,,link18.72 markedFrames504
+A,first,R13,R13,C,32040,0,Blood Knight,Orbit Blades,3,3,MARKET 3,,81.12,75.0,30,NA,NA,142,1.893,140,156,5,reserve7 active12.12
+A,first,R14,R14,C,32041,0,Penitent,Sniper Rifle,3,2,DEFEAT W3,,67.11,61.369,0,NA,NA,80,1.304,75,,,no IV
+A,first,R15,R15,C,32042,0,Revenant,Chain Lightning,3,3,MARKET 3,,81.11,75.0,29,NA,NA,153,2.04,138,164,5,copies 2
+A,first,R16,R16,C,32043,0,Revenant,Sticky Slime,3,1,DEFEAT W2,W3,42.08,35.964,0,NA,NA,57,1.585,49,,,copies 2
+B,repeat,Avoid,H14,E,32014,0,Blood Knight,Orbit Blades,7,7,MARKET 7,,227.31,215.0,32,1179,5.484,45,0.209,38,54,3,reserve5 active4.02
+B,repeat,E1,H22,E,32022,0,Revenant,Automatic Rifle,8,6,DEFEAT W7,W8,199.25,192.138,0,5643,29.37,235,1.223,58,,,copies 2
+B,repeat,E2,R07,E,32034,0,Revenant,Chain Lightning,8,8,MARKET 8,,262.36,255.0,35,15534,60.918,497,1.949,221,448,5,copies 2
+B,repeat,E3,R15,E,32042,0,Revenant,Chain Lightning,8,8,MARKET 8,,262.33,255.0,43,17301,67.847,553,2.169,150,343,5,copies 2
+B,repeat,Long,H14,C,32014,0,Blood Knight,Orbit Blades,7,0,DEFEAT W1,W2|W3|W4|W5|W6|W7,23.09,12.812,0,148,11.551,14,1.093,11,,,reserve5 active2.72
+B,repeat,P1,H22,C,32022,0,Revenant,Automatic Rifle,8,1,DEFEAT W2,W3|W4|W5|W6|W7|W8,51.12,40.131,0,814,20.283,58,1.445,18,,,copies 2
+B,repeat,P2,R07,C,32034,0,Revenant,Chain Lightning,8,8,MARKET 8,,268.36,255.0,26,17100,67.059,555,2.176,537,641,5,copies 2
+B,repeat,P3,R15,C,32042,0,Revenant,Chain Lightning,8,8,MARKET 8,,262.33,255.0,46,17754,69.624,580,2.275,442,555,5,copies 2
+B,repeat,R01,R01,C,32028,0,Gatekeeper,Maul,3,3,MARKET 3,,81.14,75.0,45,2323,30.973,150,2.0,142,156,5,block0 refill0
+B,repeat,R02,R02,C,32029,0,Arcanist,Frost Lantern,3,1,DEFEAT W2,W3,37.08,31.028,0,584,18.822,49,1.579,44,,,switch0 reactionLossEvents0
+B,repeat,R03,R03,C,32030,0,Artificer,Mines,3,0,DEFEAT W1,W2|W3,22.06,17.28,0,260,15.046,26,1.505,25,,,link16.28 markedFrames209
+B,repeat,R04,R04,C,32031,0,Artificer,Mortar,3,2,DEFEAT W3,,71.11,65.422,0,1675,25.603,115,1.758,99,,,link17.38 markedFrames489
+B,repeat,R05,R05,C,32032,0,Blood Knight,Orbit Blades,3,2,DEFEAT W3,,66.12,59.936,0,1267,21.139,76,1.268,74,,,reserve5 active4.00
+B,repeat,R06,R06,C,32033,0,Penitent,Sniper Rifle,3,0,DEFEAT W1,W2|W3,17.05,11.978,0,100,8.349,10,0.835,9,,,no IV
+B,repeat,R07,R07,C,32034,0,Revenant,Chain Lightning,3,3,MARKET 3,,81.11,75.0,31,2327,31.027,151,2.013,126,144,5,copies 2
+B,repeat,R08,R08,C,32035,0,Revenant,Sticky Slime,3,3,MARKET 3,,81.12,75.0,30,2273,30.307,151,2.013,87,111,5,copies 2
+B,repeat,R09,R09,C,32036,0,Gatekeeper,Maul,3,3,MARKET 3,,81.11,75.0,32,2274,30.32,147,1.96,142,166,5,block0 refill0
+B,repeat,R10,R10,C,32037,0,Arcanist,Frost Lantern,3,3,MARKET 3,,81.12,75.0,15,2297,30.627,150,2.0,136,148,5,switch0 reactionLossEvents0
+B,repeat,R11,R11,C,32038,0,Artificer,Mines,3,1,DEFEAT W2,W3,36.08,30.025,0,529,17.619,43,1.432,42,,,link19.08 markedFrames318
+B,repeat,R12,R12,C,32039,0,Artificer,Mortar,3,1,DEFEAT W2,W3,44.09,38.13,0,892,23.394,63,1.652,58,,,link17.45 markedFrames400
+B,repeat,R13,R13,C,32040,0,Blood Knight,Orbit Blades,3,0,DEFEAT W1,W2|W3,19.06,13.72,0,158,11.516,15,1.093,12,,,reserve5 active2.77
+B,repeat,R14,R14,C,32041,0,Penitent,Sniper Rifle,3,0,DEFEAT W1,W2|W3,25.05,19.923,0,170,8.533,17,0.853,16,,,no IV
+B,repeat,R15,R15,C,32042,0,Revenant,Chain Lightning,3,3,MARKET 3,,81.11,75.0,26,2309,30.787,152,2.027,131,162,5,copies 2
+B,repeat,R16,R16,C,32043,0,Revenant,Sticky Slime,3,1,DEFEAT W2,W3,44.08,38.288,0,754,19.693,58,1.515,43,,,copies 2
+B,repeat,SoloH20,H20,C,32020,0,Penitent,Sniper Rifle,1,0,DEFEAT W1,,24.03,19.044,0,160,8.401,16,0.84,15,,,no IV
+B,repeat,SoloH25,H25,C,32025,0,Wanderer,Falchion,1,1,MARKET 1,,25.03,20.0,36,330,16.5,33,1.65,31,43,5,none
+A,repeat,Avoid,H14,E,32014,0,Blood Knight,Orbit Blades,7,7,MARKET 7,,227.3,215.0,32,996,4.633,37,0.172,37,53,5,reserve5 active0.00
+A,repeat,E1,H22,E,32022,0,Revenant,Automatic Rifle,8,8,MARKET 8,,262.33,255.0,26,11599,45.486,396,1.553,123,285,5,copies 2
+A,repeat,E2,R07,E,32034,0,Revenant,Chain Lightning,8,8,MARKET 8,,262.33,255.0,29,15611,61.22,499,1.957,205,433,5,copies 2
+A,repeat,E3,R15,E,32042,0,Revenant,Chain Lightning,8,8,MARKET 8,,262.33,255.0,37,17153,67.267,551,2.161,133,310,5,copies 2
+A,repeat,Long,H14,C,32014,0,Blood Knight,Orbit Blades,7,3,DEFEAT W4,W5|W6|W7,109.17,97.36,0,2227,22.874,152,1.561,149,,,reserve7 active5.04
+A,repeat,P1,H22,C,32022,0,Revenant,Automatic Rifle,8,2,DEFEAT W3,W4|W5|W6|W7|W8,73.12,61.212,0,1352,22.087,88,1.438,45,,,copies 2
+A,repeat,P2,R07,C,32034,0,Revenant,Chain Lightning,8,8,MARKET 8,,268.33,255.0,31,17090,67.02,567,2.224,532,645,5,copies 2
+A,repeat,P3,R15,C,32042,0,Revenant,Chain Lightning,8,8,MARKET 8,,262.33,255.0,46,17562,68.871,573,2.247,475,583,5,copies 2
+A,repeat,R01,R01,C,32028,0,Gatekeeper,Maul,3,3,MARKET 3,,81.12,75.0,41,2206,29.413,147,1.96,140,151,5,block0 refill0
+A,repeat,R02,R02,C,32029,0,Arcanist,Frost Lantern,3,1,DEFEAT W2,W3,37.08,31.011,0,595,19.187,47,1.516,45,,,switch0 reactionLossEvents0
+A,repeat,R03,R03,C,32030,0,Artificer,Mines,3,0,DEFEAT W1,W2|W3,23.03,17.882,0,270,15.099,27,1.51,27,,,link16.88 markedFrames485
+A,repeat,R04,R04,C,32031,0,Artificer,Mortar,3,2,DEFEAT W3,,72.11,66.102,0,1750,26.474,115,1.74,96,,,link18.45 markedFrames516
+A,repeat,R05,R05,C,32032,0,Blood Knight,Orbit Blades,3,3,MARKET 3,,81.11,75.0,35,2107,28.093,135,1.8,129,134,5,reserve7 active11.27
+A,repeat,R06,R06,C,32033,0,Penitent,Sniper Rifle,3,0,DEFEAT W1,W2|W3,25.08,19.184,0,160,8.34,16,0.834,16,,,no IV
+A,repeat,R07,R07,C,32034,0,Revenant,Chain Lightning,3,3,MARKET 3,,81.12,75.0,30,2294,30.587,150,2.0,116,133,5,copies 2
+A,repeat,R08,R08,C,32035,0,Revenant,Sticky Slime,3,3,MARKET 3,,81.12,75.0,30,2300,30.667,155,2.067,63,103,5,copies 2
+A,repeat,R09,R09,C,32036,0,Gatekeeper,Maul,3,3,MARKET 3,,81.12,75.0,37,2243,29.907,147,1.96,142,165,5,block0 refill0
+A,repeat,R10,R10,C,32037,0,Arcanist,Frost Lantern,3,3,MARKET 3,,81.12,75.0,25,2355,31.4,151,2.013,135,147,5,switch0 reactionLossEvents0
+A,repeat,R11,R11,C,32038,0,Artificer,Mines,3,0,DEFEAT W1,W2|W3,22.05,16.794,0,250,14.886,25,1.489,24,,,link15.84 markedFrames241
+A,repeat,R12,R12,C,32039,0,Artificer,Mortar,3,1,DEFEAT W2,W3,45.08,38.956,0,910,23.36,63,1.617,57,,,link18.78 markedFrames296
+A,repeat,R13,R13,C,32040,0,Blood Knight,Orbit Blades,3,0,DEFEAT W1,W2|W3,16.05,10.46,0,126,12.046,11,1.052,11,,,reserve5 active1.77
+A,repeat,R14,R14,C,32041,0,Penitent,Sniper Rifle,3,2,DEFEAT W3,,69.11,63.049,0,1287,20.413,84,1.332,76,,,no IV
+A,repeat,R15,R15,C,32042,0,Revenant,Chain Lightning,3,3,MARKET 3,,81.11,75.0,16,2250,30.0,153,2.04,140,169,5,copies 2
+A,repeat,R16,R16,C,32043,0,Revenant,Sticky Slime,3,1,DEFEAT W2,W3,41.06,35.262,0,697,19.767,55,1.56,34,,,copies 2
+A,repeat,SoloH20,H20,C,32020,0,Penitent,Sniper Rifle,1,1,MARKET 1,,25.05,20.0,10,170,8.5,17,0.85,16,28,5,no IV
+A,repeat,SoloH25,H25,C,32025,0,Wanderer,Falchion,1,1,MARKET 1,,25.05,20.0,35,330,16.5,33,1.65,30,42,5,none
