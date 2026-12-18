@@ -1,8 +1,8 @@
 # The Last Vigil — public design snapshot
 
-Documentation-only public snapshot for independent AI game design consultation. Unity 3D movement-only action roguelite; Android primary, Windows development, Web secondary. 20-wave campaign, optional Endless; 25 active weapons, four families, 20 main stats, 82 Items/Relics/Keystones/Vows, nine planned callings (eight in accepted 0.8 runtime).
+Documentation-only public snapshot for independent AI game design consultation. Unity 3D movement-only action roguelite; Android primary, Windows development, Web secondary. 20-wave campaign, optional Endless; 25 active weapons, four families, 20 main stats, 82 Items/Relics/Keystones/Vows, nine implemented callings (eight innate mechanics and Wanderer).
 
-**Current status: Character Identity Revised / R12 Design Freeze approved.** 0.8 technically accepted; 0.9 nine-calling design frozen; G0 closed with residual risks accepted, original gameplay retained. Character Framework and first three identities accepted; G1 technically accepted; all nine identities implemented and technically accepted, G2 Windows structural/performance next; gameplay/balance acceptance pending. The prior independent consultation is complete.
+**Current status: Character Identity Revised / R12 Design Freeze approved.** 0.8 technically accepted; 0.9 nine-calling design frozen; G0 closed with residual risks accepted, original gameplay retained. Character Framework and first three identities accepted; G1 technically accepted; all nine identities implemented and technically accepted, G2 Windows structural/performance accepted with residual risks; .6 functional alpha next; gameplay/balance acceptance pending. The prior independent consultation is complete.
 
 ## Read first
 1. [APPROVED_DECISIONS.md](APPROVED_DECISIONS.md) — authority, approved decisions, document hierarchy.

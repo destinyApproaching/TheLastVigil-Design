@@ -14,8 +14,8 @@
 | 0.9.4.3 | Arcanist & Artificer — ACCEPTED | High / C | Owner accepted 2026-12-18 |
 | 0.9.4.4 | Blood Knight & Grave Robber — ACCEPTED | High / C | Owner accepted 2026-12-18 |
 | 0.9.4.5 | Penitent & Revenant — ACCEPTED | High / C | Owner accepted 2026-12-18 |
-| G2 | NEXT — Windows Structural & Performance Gate | diagnostic/human | .5 accepted |
-| 0.9.4.6 | Character UX & Roster Playtest | Medium / B | G2 decision |
+| G2 | Windows Structural & Performance Gate — ACCEPTED with residual risks | High / C | Owner accepted 2026-12-18 |
+| 0.9.4.6 | NEXT — Character UX & Roster Playtest | Medium / B | G2 accepted |
 | 0.9.5 | Final Regression & Technical Acceptance | High / C | .6 accepted |
 | 0.10 | Global Balance & Extensive Gameplay Testing | separate | 0.9 accepted |
 
@@ -79,6 +79,8 @@ Implement D07/D08/D12 + D09. Shared applicable intrinsic strength, five archetyp
 ## G2 — Windows structural & performance
 
 Under the Windows-only policy, compare six-slot Wanderer control with Revenant eight rapid fire, devices, statuses, proc workloads, Hungry Crowd, Silent Forge, high density and sustained Endless on Windows. Reuse staged checkpoints for controlled load; sustained real runs for memory/thermal evidence where available. Record hardware, build, FPS cap, p50/p95/p99 frame times, CPU/GPU, active counts, GC, memory and UI. Revalidate the allocation instrument with a positive control (old 4096-byte control returned zero); no allocation-free claim from GC. Optimize measured hotspots; no hidden gameplay changes by FPS or unapproved caps. Android device checks and WebGL runtime checks are deferred, not passed; Windows measurements are not mobile evidence.
+
+**G2 technical acceptance (2026-12-18).** G2 accepted by Project Owner with residual risks after independent review. Reported Focused 31/31 PlayMode and 11/11 EditMode; no gameplay, save or budget changes, Core/Full not repeated. Two staged rendered Endless runs each completed 13 waves and over 16 minutes of real combat at about 59.9 FPS (720p, 60 FPS cap); no observed queue overflow or progressive degradation within the bounded sample. Development allocation positive/negative controls passed (4128/0 B); ordinary player allocation bytes remain BLOCKED. Initial timing stalls/interruption, missing counters, unattributed Unity shutdown residuals and limited workload/reproducibility remain accepted limitations. No allocation-free, leak-free, natural progression or cross-platform claim; no independent Unity execution. No optimization justified. Windows-only, Android/WebGL deferred. Next .6 functional alpha with 27 structural selections and 27+16 human screening runs, integrated Full .9.5, global balance 0.10.
 
 ## 0.9.4.6 — UX and roster playtest
 
